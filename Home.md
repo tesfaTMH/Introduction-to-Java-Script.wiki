@@ -15,10 +15,17 @@ include Undefined, Null, Boolean, Number, String, and Symbol. When you assign a 
 ### Reference types
 include Object, Array, and Function. When you assign a variable with a reference data type to another variable, JavaScript stores not the value itself, but a reference to that value. Any changes made through this reference will affect the original value because they both refer to the same place in memory.
 > //Modifying Object Through a Different Reference
+
 > const person1 = { name: "Alice", age: 20 };
+
 > const person2 = person1;
+
 > //modify age
+
 > person2.age = 30;
+
 > person1.name = "Emmanuel";
+
 > console.log("person2", person2);
+
 > console.log("person1", person1);
