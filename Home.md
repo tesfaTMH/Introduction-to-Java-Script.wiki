@@ -1,0 +1,17 @@
+Welcome to the Introduction-to-Java-Script wiki!
+
+## Data Types in JavaScript
+### Primitive types 
+include Undefined, Null, Boolean, Number, String, and Symbol. When you assign a variable with a primitive data type to another variable, JavaScript stores the value directly and any changes to one variable do not affect the other.
+> let firstPrimitive = 10;
+> let secondPrimitive = firstPrimitive;
+
+> firstPrimitive = 20;
+
+> console.log(firstPrimitive); // 20
+
+***
+console.log(secondPrimitive); // 10
+
+###Reference types
+include Object, Array, and Function. When you assign a variable with a reference data type to another variable, JavaScript stores not the value itself, but a reference to that value. Any changes made through this reference will affect the original value because they both refer to the same place in memory.
