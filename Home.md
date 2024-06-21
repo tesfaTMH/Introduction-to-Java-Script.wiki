@@ -24,8 +24,8 @@ include Object, Array, and Function. When you assign a variable with a reference
 
 > person2.age = 30;
 
-> person1.name = "Emmanuel";
+> person1.name = "Marta";
 
-> console.log("person2", person2);
+> console.log("person2", person2); // person2 {name: "Marta", age:30}
 
-> console.log("person1", person1);
+> console.log("person1", person1); // person1 {name: "Marta", age:30}
