@@ -29,3 +29,10 @@ include Object, Array, and Function. When you assign a variable with a reference
 > console.log("person2", person2); // person2 {name: "Marta", age:30}
 
 > console.log("person1", person1); // person1 {name: "Marta", age:30}
+
+## Array of objects in JavaScript
+
+An array of objects in JavasScript is a collection of elements that individually hold a number of properties and values. For example, lets define students with id, name and grade 
+
+> students = [{id:1, name: "student1", grade: 80}, {id:2, name: "student2", grade: 90}, {id:3, name: "student3", grade: 70}]
+
