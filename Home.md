@@ -36,3 +36,12 @@ An array of objects in JavasScript is a collection of elements that individually
 
 > students = [{id:1, name: "student1", grade: 80}, {id:2, name: "student2", grade: 90}, {id:3, name: "student3", grade: 70}]
 
+Approaches used to modify or access array elements are
+
+### Add student: 
+
+> students.push({id, name, grade})
+
+### Accessing using Bracket notation
+
+> students[0]
