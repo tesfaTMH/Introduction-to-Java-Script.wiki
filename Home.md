@@ -51,5 +51,7 @@ Approaches used to modify or access array elements are
 modern readable alternative to "for" loop. It iterates through an array and executes a provided function. It runs a callback function for each array item. The callback function takes a current value, index and entire array element as parameter.
 
 > students.forEach(function callback(currentValue, index, students){
-> // code logic
+
+> // code logic here ...
+
 > })
