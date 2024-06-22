@@ -38,10 +38,18 @@ An array of objects in JavasScript is a collection of elements that individually
 
 Approaches used to modify or access array elements are
 
-### Add student: 
+### Add student using push(): 
 
 > students.push({id, name, grade})
 
 ### Accessing using Bracket notation
 
 > students[0]
+
+### forEach
+
+modern readable alternative to "for" loop. It iterates through an array and executes a provided function. It runs a callback function for each array item. The callback function takes a current value, index and entire array element as parameter.
+
+> students.forEach(function callback(currentValue, index, students){
+> // code logic
+> })
