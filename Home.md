@@ -55,3 +55,17 @@ modern readable alternative to "for" loop. It iterates through an array and exec
 > // code logic here ...
 
 > })
+
+### map()
+
+### filter()
+
+### splice()
+
+### Object.assign()
+
+### find()
+
+### some()
+
+### every()
